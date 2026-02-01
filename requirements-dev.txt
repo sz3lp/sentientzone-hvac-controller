@@ -1,0 +1,9 @@
+Flask
+python-dateutil
+adafruit-circuitpython-dht
+RPi.GPIO
+requests
+pytest
+pytest-mock
+flake8
+mypy

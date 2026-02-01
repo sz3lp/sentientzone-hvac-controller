@@ -1,0 +1,21 @@
+{
+  "device_id": "zone1",
+  "thresholds": {
+    "cool": 75,
+    "heat": 68
+  },
+  "pins": {
+    "dht": 17,
+    "pir": 27,
+    "cool_relay": 23,
+    "heat_relay": 22,
+    "fan_relay": 24
+  },
+  "loop_interval": 10,
+  "cloud_url": "http://example.com/api",
+  "ifi_url": "http://example.com/ifi",
+  "pull_config_url": "http://example.com/config",
+  "allow_remote_config": true,
+  "protected_keys": ["device_id", "pins"],
+  "motion_timeout": 300
+}

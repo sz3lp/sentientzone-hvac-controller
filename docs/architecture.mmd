@@ -1,0 +1,32 @@
+%% Architecture diagram — render with Mermaid (e.g. mermaid-cli: mmdc -i architecture.mmd -o architecture.png)
+%% Or paste into https://mermaid.live
+
+flowchart LR
+    subgraph Inputs
+        DHT[DHT22]
+        PIR[PIR]
+        OVR[Override API/Button]
+    end
+
+    subgraph Decision
+        SM[State Machine]
+        OM[Override Manager]
+        OM --> SM
+    end
+
+    subgraph Persistence
+        ST[State Manager]
+        ST --> SM
+    end
+
+    subgraph Outputs
+        REL[Relays cool/heat/fan]
+        API[Flask API]
+    end
+
+    DHT --> SM
+    PIR --> SM
+    OVR --> OM
+    SM --> REL
+    SM --> ST
+    ST --> API

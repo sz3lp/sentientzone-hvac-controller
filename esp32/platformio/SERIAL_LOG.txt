@@ -1,0 +1,11 @@
+[MAIN] Booting simulated ESP32 HVAC controller
+[MAIN] Simulating WiFi connection...
+[MAIN] WiFi connected
+[MAIN] OTA initialized (simulated)
+[HVAC] Controller started
+[HVAC] Temp: 25.13 C
+[HVAC] Cooling ON, Heating OFF, Fan ON
+[MAIN] OTA handle and watchdog tick (simulated)
+[HVAC] Temp: 21.42 C
+[HVAC] Heating ON, Cooling OFF, Fan ON
+[MAIN] OTA handle and watchdog tick (simulated)

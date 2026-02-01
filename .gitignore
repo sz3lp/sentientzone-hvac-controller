@@ -1,0 +1,23 @@
+# Ignore secrets and local config
+config/config.json
+config/*.secret
+
+# Runtime state and logs (use SZ_BASE_DIR; paths not hardcoded)
+state/state.json
+state/state_backup.json
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Optional proof artifacts (add real ones if desired)
+proof/wiring_photo.jpg
+proof/demo.gif

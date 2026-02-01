@@ -1,0 +1,25 @@
+%% State machine diagram — render with Mermaid (e.g. mermaid-cli: mmdc -i state_machine.mmd -o state_machine.png)
+%% Or paste into https://mermaid.live
+
+stateDiagram-v2
+    [*] --> OFF
+
+    OFF --> FAN_ONLY: temp in band, motion
+    OFF --> HEAT_ON: temp < heat_threshold
+    OFF --> COOL_ON: temp > cool_threshold, motion
+
+    FAN_ONLY --> OFF: no motion / timeout
+    FAN_ONLY --> HEAT_ON: temp < heat_threshold
+    FAN_ONLY --> COOL_ON: temp > cool_threshold, motion
+
+    HEAT_ON --> OFF: cooldown (10s) if COOL requested
+    HEAT_ON --> FAN_ONLY: temp in band
+    HEAT_ON --> COOL_ON: temp > cool, motion (after cooldown)
+
+    COOL_ON --> OFF: cooldown (10s) if HEAT requested
+    COOL_ON --> FAN_ONLY: temp in band
+    COOL_ON --> HEAT_ON: temp < heat (after cooldown)
+
+    note right of OFF: Override wins over all
+    note right of HEAT_ON: 10s min between HEAT ↔ COOL
+    note right of COOL_ON: Sensor fail → OFF

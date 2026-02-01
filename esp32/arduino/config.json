@@ -1,0 +1,9 @@
+{
+  "dht_pin": 4,
+  "cool_pin": 23,
+  "heat_pin": 22,
+  "fan_pin": 21,
+  "target_temp": 22.0,
+  "threshold": 1.0,
+  "control_mode": "relay"
+}
