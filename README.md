@@ -126,7 +126,7 @@ Use when you want a second zone or a standalone node; the Pi remains the primary
 ## Repo Structure
 
 ```
-config/             Config (use .example; do not commit secrets)
+config/             Config (use .example)
 state/              Runtime state (gitignored)
 logs/               Logs, metrics, decision log (gitignored)
 proof/              Proof pack: run logs, decision trace, wiring photo
@@ -148,4 +148,4 @@ MIT. See [LICENSE](LICENSE).
 
 ---
 
-*When presenting this project: “I built a deployed HVAC controller as a safety-minded embedded/control system: explicit state transitions, interlocks, override and health endpoints, and operational logs. It’s closer to field equipment than a hobby project.”*
+I built a deployed HVAC controller as a safety-minded embedded/control system: explicit state transitions, interlocks, override and health endpoints, and operational logs. It’s closer to field equipment than a hobby project
